@@ -1,0 +1,41 @@
+HOOFDPROGRAMMA
+1. Start het programma.
+2. Vraag hoeveel spelers er meedoen (1 t/m 4).
+3. Is het aantal ongeldig? Vraag het opnieuw.
+4. Maak een lege scorekaart voor elke speler.
+5. Herhaal:
+      a. Laat de speler die aan de beurt is een beurt spelen.
+      b. Zijn alle scorekaarten vol? Stop met herhalen.
+      c. Zo niet, dan is de volgende speler aan de beurt.
+6. Bereken per speler de eindscore (met bonus bij 63 of meer boven).
+7. Toon de winnaar en de scores.
+8. Einde.
+
+
+BEURT
+1. Gooi alle 5 dobbelstenen. worp = 1.
+2. Toon de worp.
+3. Herhaal zolang worp kleiner is dan 3 en de speler opnieuw wil gooien:
+      a. Laat de speler kiezen welke stenen vast blijven liggen.
+      b. Gooi de andere stenen opnieuw. worp = worp + 1.
+      c. Toon de worp.
+4. Toon voor elke vrije categorie de score die deze worp zou opleveren.
+5. Laat de speler een categorie kiezen.
+      Is de categorie al ingevuld of bestaat hij niet? Vraag opnieuw.
+6. Vul de score in op de scorekaart.
+7. De beurt is klaar.
+
+
+SCORE BEREKENEN (ruleset)
+- Bovenste vakken (1 t/m 6): tel hoe vaak het getal voorkomt, maal het getal.
+- Three of a kind: minstens 3 gelijke, dan het totaal van alle ogen, anders 0.
+- Four of a kind: minstens 4 gelijke, dan het totaal van alle ogen, anders 0.
+- Full house: 3 gelijke en een paar, dan 25, anders 0.
+- Small straight: 4 oplopende stenen, dan 30, anders 0.
+- Large straight: 5 oplopende stenen, dan 40, anders 0.
+- Yahtzee: alle 5 gelijk, dan 50, anders 0.
+- Chance: het totaal van alle ogen.
+
+EINDSCORE
+1. Tel alle ingevulde scores op.
+2. Zijn de bovenste vakken samen 63 of meer? Tel dan 35 bij op.
